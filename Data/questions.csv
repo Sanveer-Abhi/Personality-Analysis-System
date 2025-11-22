@@ -1,0 +1,11 @@
+id,question,trait,weight,reverse
+1,I enjoy being the center of attention,Extraversion,1,0
+2,I feel uncomfortable around people,Extraversion,1,1
+3,I like to keep things organized,Conscientiousness,1,0
+4,I often forget to put things back,Conscientiousness,1,1
+5,I get stressed easily,Neuroticism,1,0
+6,I remain calm even during emergencies,Neuroticism,1,1
+7,I enjoy trying new things,Openness,1,0
+8,I prefer familiar routines,Openness,1,1
+9,I care about others’ feelings,Agreeableness,1,0
+10,I find it hard to empathize with others,Agreeableness,1,1
