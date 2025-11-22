@@ -7,7 +7,7 @@ class Database:
         self.conn = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="Abhi!!!!1",
+            password="",
             database="personality_system"
         )
         self.cur = self.conn.cursor()
